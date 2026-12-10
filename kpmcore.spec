@@ -1,7 +1,7 @@
 #define git 20240218
 %define gitbranch release/24.02
 %define gitbranchd %(echo %{gitbranch} |sed -e "s,/,-,g")
-%define major 13
+%define major 14
 %define libname %mklibname %{name}-kf6
 %define devname %mklibname %{name}-kf6 -d
 # Renamed after 6.0 2025/07/22
